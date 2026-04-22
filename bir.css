@@ -1,0 +1,107 @@
+ body{
+    background-color: rgb(255, 225, 196);
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    padding: 0;
+    color: blue;
+}
+header{
+    background-color: rgb(157, 255, 0);
+    color: chocolate;
+    padding: 20px;
+    font-size: 1.5rem;
+    
+}
+img{
+    width: 260px;
+    height:260px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin: 20px auto;
+    border: 5px solid rgb(13, 132, 243);  
+}
+
+h2{
+
+   color: brown;
+   text-shadow: 1px 2px rgb(47, 255, 238); 
+   margin-top: 5px;
+}
+..main-rectangle{
+    width: 100%;
+    height: 450px;
+    object-fit: cover;
+    box-sizing: content-box;
+    border-color: green;
+
+}
+.home-image{
+width: 90%;
+height: auto;
+border: goldenrod;
+box-sizing: border-box;
+
+
+}
+
+.gallery-item img{
+    width: 100%;
+    height: 120px;
+    object-fit: cover;
+}
+
+
+nav ul{
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    justify-content: right;
+    background-color: rgb(43, 137, 226);
+}
+
+nav ul li{
+    padding: 5px;
+    margin: 10px;
+ 
+}
+nav ul li a{
+    color: red(13, 10,11);
+    font-weight: bold;
+    transition: color 1s;
+    text-decoration: none;
+}
+nav ul li a:hover{
+    color: #fff;
+    
+}
+section{
+    padding: 10rem;
+    text-align: center;
+    max-width: 800px;
+    margin: auto;
+}
+.project{
+    background-color: gold;
+    border: 2px solid blue;
+    padding: 100px;
+    margin: 200px 0;
+    background: #fff;
+    box-shadow : 0 4px rgb(0, 0, 0,0.1);
+    border-radius: 5px;
+    transition: 0.5s;
+}
+.project:hover{
+    transform: scale(1.5);
+}
+ul{
+    list-style-type: none;
+    padding: 0;
+}
+ul li{
+    background:darkkhaki ;
+    padding: 20px;
+    margin: 10px 0;
+    border-radius: 10px;
+    box-shadow: 0 3px 6px rgb(47, 255, 238);
+  }
